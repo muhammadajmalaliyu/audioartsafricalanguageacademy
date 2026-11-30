@@ -13,7 +13,7 @@ export default function Home() {
     [
       "🎧",
       "Native voice audio:",
-      "Hear natural pronunciation, tone, and rhythm from real speakers -  noy robotic text-to-speech.",
+      "Hear natural pronunciation, tone, and rhythm from real speakers -  not robotic text-to-speech.",
     ],
     [
       "📝",
@@ -37,7 +37,7 @@ export default function Home() {
           quick quizzes - starting with <b className="text-white">Hausa</b>,{" "}
           <b className="text-white">Yorùbá</b> and{" "}
           <b className="text-white">Igbo,</b> and growing across more languages
-          every week.
+          every week. Urhobo, Ndokwa and Afemai loading...
         </p>
       </section>
       <section id="try" className="mt-5 max-w-md mx-auto space-y-3">
